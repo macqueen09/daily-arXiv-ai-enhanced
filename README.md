@@ -25,6 +25,8 @@ You can modify it in `.github/workflows/run.yml`
 9. If you wish to modify the content in `README.md`, do not directly edit README.md. You should edit `template.md`.
 
 # Content
+[2027-01-01](data/2027-01-01.md)
+
 [2026-12-31](data/2026-12-31.md)
 
 [2026-12-30](data/2026-12-30.md)
